@@ -2,7 +2,7 @@
     "packages": [
         {
             "name": "zardoy.waila",
-            "version": "0.0.6",
+            "version": "0.0.7",
             "scriptMainUnstable": true,
             "description": "WAILA - block/entity cursor info"
         },

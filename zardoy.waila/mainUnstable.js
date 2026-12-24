@@ -49,6 +49,7 @@ const createTooltip = () => {
         font-size: 12px;
         text-align: center;
         min-width: 100px;
+        white-space: nowrap;
         transform-origin: top left;
         pointer-events: none;
     `
